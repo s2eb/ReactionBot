@@ -79,11 +79,11 @@ export const aboutMessage = `🤖 <a href='SayaProject'>Sᴀʏᴀ PʀᴏJᴇᴄ�
 // ---- FEATURE: /donate payment info ----
 export const donateMessage = `🎁 𝗦𝘂𝗽𝗽𝗼𝗿𝘁 𝗧𝗵𝗲 𝗣𝗿𝗼𝗷𝗲𝗰𝘁
 
-<i>𝖨𝖿 𝗒𝗈𝗎 𝖾𝗇𝗃𝗈𝗒 𝗎𝗌𝗂𝗇𝗀 𝗍𝗁𝗂𝗌 𝖻𝗈𝗍 𝖺𝗇𝖽 𝗐𝖺𝗇𝗍 𝗍𝗈 𝗌𝗎𝗉𝗉𝗈𝗋𝗍 𝗂𝗍𝗌 𝖽𝖾𝗏𝖾𝗅𝗈𝗉𝗆𝖾𝗇𝗍, 𝖺𝗇𝗒 𝖼𝗈𝗇𝗍𝗋𝗂𝖻𝗎𝗍𝗂𝗈𝗇 𝗂𝗌 𝖺𝗉𝗉𝗋𝖾𝖼𝗂𝖺𝗍𝖾𝖽 ✨</i>
+<i>If you enjoy using this bot and want to support its development, any contribution is appreciated 🌟</i>
 
-────────────────
+━━━━━━━━━━━━
 
-<i>𝖤𝗏𝖾𝗋𝗒 𝗌𝗎𝗉𝗉𝗈𝗋𝗍 𝗁𝖾𝗅𝗉𝗌 𝗄𝖾𝖾𝗉 𝗍𝗁𝖾 𝗉𝗋𝗈𝗃𝖾𝖼𝗍 𝗋𝗎𝗇𝗇𝗂𝗇𝗀. 𝖳𝗁𝖺𝗇𝗄 𝗒𝗈𝗎 🙏</i>`
+<i>Every support helps keep the project running. Thank you 🙏</i>`;
 
 // ══════════════════════════════════════════════════════════════
 // SHORT MESSAGES & STATUS STRINGS
